@@ -515,3 +515,18 @@ print(f'\nPASO 10: Gráficos')
 graficar(prices, senales, resultados, TICKER_Y, TICKER_X)
 
 print(f'Análisis finalizado.')
+
+#Conclusiones
+1. A partir de los resultados obtenidos, se puede decir que sí existe una relación de largo plazo entre los activos analizados. Esto quiere decir que, aunque cada uno tenga movimientos propios en ciertos momentos, en general tienden a comportarse de forma similar con el tiempo. Por eso, en teoría, tiene sentido intentar aplicar una estrategia de pares con ellos.
+
+
+2. También se observa que el spread entre ambos es estable y tiende a volver a su punto medio. Es decir, cuando uno se separa del otro, esa diferencia no dura para siempre, sino que eventualmente se corrige. Sin embargo, este proceso no es tan rápido como se esperaría, lo que hace que las oportunidades de aprovechar esas correcciones no aparezcan con mucha frecuencia.
+
+
+3. Por otro lado, la relación entre los activos es bastante fuerte desde el punto de vista estadístico, lo cual respalda el modelo en términos teóricos. Aun así, cuando se mira el desempeño real de la estrategia, los resultados no son buenos, ya que se obtienen rendimientos negativos tanto en el total como en el análisis anual.
+
+
+4. En cuanto al riesgo, aunque la estrategia no presenta una volatilidad muy alta, sí tiene caídas importantes que no logran compensarse con ganancias. Esto hace que, en términos generales, no sea atractiva, ya que el riesgo que se asume no se ve reflejado en buenos resultados.
+
+
+5. Finalmente, la estrategia tampoco resulta muy efectiva en la práctica, ya que gana menos veces de las que pierde y además genera pocas operaciones. En conjunto, todo esto muestra que, aunque la idea funciona bien en teoría, en la práctica no logra ser rentable en este caso.
